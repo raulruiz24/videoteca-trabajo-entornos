@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Raúl Ruiz">
+  <title>Videoteca del instituto</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef2f7;
+      color: #263238;
+    }
+
+    header {
+      background: linear-gradient(135deg, #172554, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    header h1 {
+      font-size: 38px;
+      margin: 0 0 10px;
+    }
+
+    header p {
+      font-size: 18px;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #facc15;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    h2 {
+      color: #1e40af;
+      text-align: center;
+      font-size: 30px;
+    }
+
+    .intro {
+      text-align: center;
+      color: #64748b;
+      margin-bottom: 30px;
+    }
+
+    ol {
+      background: white;
+      padding: 20px 40px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px #00000010;
+    }
+
+    ol a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      background: white;
+      margin: 25px 0;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px #00000012;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px #00000020;
+    }
+
+    section h3 {
+      color: #1d4ed8;
+      font-size: 24px;
+    }
+
+    section img {
+      width: 160px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    iframe {
+      border: none;
+      border-radius: 12px;
+      margin-top: 10px;
+    }
+
+    aside {
+      background: #dbeafe;
+      padding: 20px;
+      border-left: 5px solid #2563eb;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    footer {
+      background: #172554;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 40px;
+    }
+
+    footer input {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      margin: 10px;
+    }
+
+    footer button {
+      background: #facc15;
+      color: #172554;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer button:hover {
+      background: #fde68a;
+    }
+
+    small {
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🎬 VIDEOTECA DEL INSTITUTO</h1>
+    <p>¡Descubre, disfruta y aprende a través del cine!</p>
+
+    <nav>
+      <a href="#catalogo">📚 Catálogo</a>
+      <a href="#horario">🕒 Horario</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <h2 id="catalogo">🍿 Nuestro catálogo de películas</h2>
+    <p class="intro">
+      Explora nuestras películas y disfruta de grandes historias.
+    </p>
+
+    <h3>📖 Índice de películas</h3>
+
+    <ol>
+      <li><a href="#sintel">Sintel</a></li>
+      <li><a href="#big-buck-bunny">Big Buck Bunny</a></li>
+      <li><a href="#tears-of-steel">Tears of Steel</a></li>
+    </ol>
+
+    <section id="sintel">
+      <h3>🐉 Sintel</h3>
+      <p>¡La nueva película ya está disponible!</p>
+      <p>Una emocionante aventura llena de fantasía, amistad y acción.</p>
+      <img src="img/sintel.jpg" alt="Cartel de la película Sintel">
+    </section>
+
+    <section id="big-buck-bunny">
+      <h3>🐰 Big Buck Bunny</h3>
+      <p>¡Dos ejemplares nuevos en la sección infantil!</p>
+      <p>Una divertida historia de animación para disfrutar en familia.</p>
+      <img src="img/bigbuckbunny.jpg" alt="Cartel del corto Big Buck Bunny">
+    </section>
+
+    <section id="tears-of-steel">
+      <h3>🤖 Tears of Steel</h3>
+      <p>Disfruta de la ciencia ficción y los efectos especiales.</p>
+      <p>Una aventura futurista que combina tecnología y acción.</p>
+
+      <iframe width="400" height="225"
+        style="max-width: 100%;"
+        src="https://www.youtube.com/embed/R6MlUcmOul8"
+        title="Tears of Steel - Blender VFX Open Movie"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <aside>
+      <h3>💡 ¿Sabías que...?</h3>
+      <p>Puedes renovar un préstamo hasta dos veces.</p>
+      <p>¡No olvides devolver tus películas a tiempo!</p>
+    </aside>
+
+  </main>
+
+  <footer id="horario">
+    <h2 style="color:white;">🕒 Nuestro horario</h2>
+    <p>IES Ejemplo · Abierto de 8:30 a 14:30</p>
+
+    <hr>
+
+    <h3>📩 ¡Suscríbete a nuestras novedades!</h3>
+
+    <form action="#" method="post">
+      <label for="email">Tu correo electrónico:</label>
+      <input type="email" id="email" name="email"
+             placeholder="ejemplo@gmail.com" required>
+      <button type="submit">Enviar ✉️</button>
+    </form>
+
+    <br>
+
+    <p>
+      <small>
+        Carteles y películas: Blender Foundation.
+        Licencia CC BY 3.0.
+      </small>
+    </p>
+
+    <p>© 2026 Videoteca del Instituto | Creado por Raúl Ruiz</p>
+  </footer>
+
+</body>
+</html>
